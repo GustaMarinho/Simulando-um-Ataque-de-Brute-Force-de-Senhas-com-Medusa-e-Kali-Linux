@@ -21,10 +21,7 @@ O projeto tem como objetivo invadir sistemas por meio de brute force usando a fe
 - Metaspoitable2 
 
 ## Passos
-drag & drop screenshots here or use imgur and reference them using imgsrc
+1. Para começar um ataque, devemos primeiramente descobrir o IP do nosso alvo. podemos dar um "ifconfig" em uma máquina preparada para isso. No meu caso é o metaspoitable. Mas também conseguimos descobrir o IP do alvo usando o nmap junto com a rede em que esse alvo essa. Exemplo: 192.168.10.0/24
 
-Every screenshot should have some text explaining what the screenshot is about.
+<img width="717" height="394" alt="step1 descobrir ip" src="https://github.com/user-attachments/assets/37d02352-fc55-422e-9293-8fe06e50768d" />
 
-Example below.
-
-*Ref 1: Network Diagram*
