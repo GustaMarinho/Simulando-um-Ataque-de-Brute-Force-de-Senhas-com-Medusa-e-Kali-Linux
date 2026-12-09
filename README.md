@@ -33,5 +33,9 @@ O projeto tem como objetivo invadir sistemas por meio de brute force usando a fe
 
 <img width="1026" height="567" alt="step 3 tentar logar no ftp" src="https://github.com/user-attachments/assets/fff7a3e9-e1cd-4683-93e1-9a9ce311bbc4" />
 
+4. Colocando nosso comando para iniciar o ataque ele acha o usuário e a senha que ambos são msfadmin. Mas o que cada parâmetro desse comando faz? o -h indica nosso host alvo, o -U indica a wordlist de usuários que iremos utilizar (caso utilizássemos -u significa que o usuário estava encontrado e o medusa tentaria as senhas apenas com o user que a gente disponibilizou) mesma coisa com o -P, a diferença é que ele indica a wordlist de senhas. E por fim, o -M que indica o serviço que iremos explorar.
+
+<img width="1021" height="575" alt="step 4 fazer o ataque de força bruta e descobrir a senha" src="https://github.com/user-attachments/assets/aa176a6a-30b7-4c64-bded-16530456e171" />
+
 
 
