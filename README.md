@@ -65,4 +65,18 @@ Dessa forma, o Medusa testa sistematicamente cada combinação possível entre a
 
 <img width="1026" height="534" alt="invadindo sistema web achando credenciais" src="https://github.com/user-attachments/assets/61a74394-c10b-4ae7-894b-78b729b1e9b9" />
 
+5. Após colocar o usuário "admin" e a senha "password" conseguimos logar no sistema
+
+<img width="1356" height="655" alt="inavidindo sistema web sucesso" src="https://github.com/user-attachments/assets/cf811d3c-5ae4-4b84-8be9-6623aa2b2b7f" />
+
+## Considerações finais
+
+Após esses testes, fica claro para nós que usar senhas fortes é essencial para a segurança dos sistemas. Usar senhas complexas com caracteres especiais, letras maiúsculas e minúsculas e usar MFA nos previne de um ataque de brute force
+
+Além disso, desativar portas que não estão sendo usadas, mudar a porta padrão e setar um IP de uma máquina para que apenas ela possa acessar aquele serviço, nos dá uma segurança extra.
+
+E se a porta não puder ser desativada? é importante que deixemos todos os serviços que rodam nelas atualizados e fazer verificações de tempos em tempos para que tenhamos certeza de que nenhum serviço esteja desatualizado. podemos verificar se algum serviço tem uma vulnerabilidade tem alguma vulnerabilidade conhecida com uma simples pesquisa na internet.
+
+Obrigado!
+
 
