@@ -25,3 +25,7 @@ O projeto tem como objetivo invadir sistemas por meio de brute force usando a fe
 
 <img width="717" height="394" alt="step1 descobrir ip" src="https://github.com/user-attachments/assets/37d02352-fc55-422e-9293-8fe06e50768d" />
 
+2. Após isso, devemos fazer uma varredura de portas, afim de encontrar portas abertas e encontrar vulnerabilidades a ser exploradas
+
+<img width="1027" height="567" alt="step 2 varredura de portas" src="https://github.com/user-attachments/assets/ed252730-b275-4168-8642-dda716038a3d" />
+
