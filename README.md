@@ -49,4 +49,8 @@ Agora iremos invadir um sistema web em uma página de login por meuo do Damn Vul
 
 <img width="1366" height="656" alt="invadindo um sistema web" src="https://github.com/user-attachments/assets/b6869244-d682-42af-89f9-4f3620ff42f9" />
 
+2. Mas como essa página funciona? Ao inspecionar essa página, vemos que ao colocar um usuário e uma senha incorreta o servidor nos retorna uma mensagem de erro (ela é importante futuramente)
+
+<img width="1362" height="656" alt="invadindo sistema web entender funcionamento" src="https://github.com/user-attachments/assets/fb7a1163-5446-442c-87d5-a841b743f808" />
+
 
