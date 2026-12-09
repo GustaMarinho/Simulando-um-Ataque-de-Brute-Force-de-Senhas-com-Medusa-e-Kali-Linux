@@ -29,3 +29,9 @@ O projeto tem como objetivo invadir sistemas por meio de brute force usando a fe
 
 <img width="1027" height="567" alt="step 2 varredura de portas" src="https://github.com/user-attachments/assets/ed252730-b275-4168-8642-dda716038a3d" />
 
+3. Percebi que a porta ftp estava aberta, então tentei login, mas não tenho a senha e o usuário para fazer o login. É aqui que vamos usar a medusa, iremos usar wordlists para ela puxar os usuários e as senhas para achar a combinação certa
+
+<img width="1026" height="567" alt="step 3 tentar logar no ftp" src="https://github.com/user-attachments/assets/fff7a3e9-e1cd-4683-93e1-9a9ce311bbc4" />
+
+
+
