@@ -37,5 +37,8 @@ O projeto tem como objetivo invadir sistemas por meio de brute force usando a fe
 
 <img width="1021" height="575" alt="step 4 fazer o ataque de força bruta e descobrir a senha" src="https://github.com/user-attachments/assets/aa176a6a-30b7-4c64-bded-16530456e171" />
 
+5. Após esses passos, conseguimos ter acesso ao serviço ftp
+
+<img width="1027" height="571" alt="step 5 ter acesso ao serviço" src="https://github.com/user-attachments/assets/f4a38049-d0db-4194-a9d4-732080184fa9" />
 
 
