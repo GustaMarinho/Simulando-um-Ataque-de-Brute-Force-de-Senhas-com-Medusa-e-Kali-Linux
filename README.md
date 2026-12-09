@@ -53,12 +53,16 @@ Agora iremos invadir um sistema web em uma página de login por meuo do Damn Vul
 
 <img width="1362" height="656" alt="invadindo sistema web entender funcionamento" src="https://github.com/user-attachments/assets/fb7a1163-5446-442c-87d5-a841b743f808" />
 
-4. O comando utilizado foi medusa -h 192.168.1.16 -U users.txt -P pass.txt -M http -m PAGE:"/dvwa/login.php" -m FORM:"username=^USER^&password=^PASS^&Login=Login" -m FAIL="Login failed" -t 6. Nele, a flag -h define o IP da máquina alvo, enquanto -U e -P apontam, respectivamente, para as wordlists de usuários e senhas que serão testadas. A opção -M http indica ao Medusa que o módulo de ataque utilizado será o de formulários web, já que o alvo é a tela de login do DVWA.
+3. O comando utilizado foi medusa -h 192.168.1.16 -U users.txt -P pass.txt -M http -m PAGE:"/dvwa/login.php" -m FORM:"username=^USER^&password=^PASS^&Login=Login" -m FAIL="Login failed" -t 6. Nele, a flag -h define o IP da máquina alvo, enquanto -U e -P apontam, respectivamente, para as wordlists de usuários e senhas que serão testadas. A opção -M http indica ao Medusa que o módulo de ataque utilizado será o de formulários web, já que o alvo é a tela de login do DVWA.
 
 Dentro desse módulo, o parâmetro -m PAGE especifica o caminho da página de login (/dvwa/login.php), e o -m FORM reproduz exatamente a estrutura dos dados enviados pelo formulário, substituindo os campos de usuário e senha pelos marcadores ^USER^ e ^PASS^, que o Medusa preenche automaticamente a cada tentativa com os valores das wordlists. Já o -m FAIL define o texto de referência usado para identificar uma tentativa de login mal-sucedida — nesse caso, a string "Login failed", que aparece na resposta sempre que a combinação de usuário e senha está incorreta. Por fim, a flag -t 6 define o número de threads simultâneas, controlando quantas tentativas de login são feitas em paralelo para acelerar o processo de força bruta.
 
 Dessa forma, o Medusa testa sistematicamente cada combinação possível entre as listas de usuários e senhas, enviando-as ao formulário do DVWA e verificando a resposta do servidor: enquanto a mensagem "Login failed" continuar presente, a ferramenta segue tentando; quando essa mensagem deixar de aparecer, isso indica que uma combinação válida de credenciais foi encontrada.
 
 <img width="844" height="91" alt="invadindo sistema web codigo" src="https://github.com/user-attachments/assets/d3ca16ca-b85f-482a-9ebd-a043b480e726" />
+
+4.A comando nos retorna as respostas de forma rápida, mostrando várias tentativas e vários "SUCESS" iremos tentar cada um deles para validar na tela de login
+
+<img width="1026" height="534" alt="invadindo sistema web achando credenciais" src="https://github.com/user-attachments/assets/61a74394-c10b-4ae7-894b-78b729b1e9b9" />
 
 
