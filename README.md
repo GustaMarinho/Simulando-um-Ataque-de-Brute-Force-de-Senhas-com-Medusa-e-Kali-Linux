@@ -6,14 +6,12 @@
 O projeto tem como objetivo invadir sistemas por meio de brute force usando a ferramenta medusa, além de outras ferramentas adicionais. 
 
 ### Habilidades desenvolvidas 
-[Bullet Points - Remove this afterwards]
 
 - Varreduras de portas com Nmap.
 - Uso de wordlists para comprometer sistemas com medusa.
 - Detecção de vulnerabilidades em sistemas de login e senhas.
 
 ### Tools Used
-[Bullet Points - Remove this afterwards]
 
 - Medusa
 - Nmap
